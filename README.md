@@ -1,16 +1,16 @@
-## Hi there 👋
+### 👋 ¡Hola! Soy Juan Felipe Muñoz
 
-<!--
-**P1P3RR4/P1P3RR4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Ingeniería de Sistemas y Computación en la Pontificia Universidad Javeriana Cali.
 
-Here are some ideas to get you started:
+💻 Actualmente enfocado en desarrollo de software, análisis de datos e inteligencia artificial aplicada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 En este momento trabajo en:
+- Mi proyecto de grado: un **modelo de Machine Learning en Python** que controlará la IA de un videojuego desarrollado en Unreal Engine.
+- Desarrollo de un **videojuego educativo en Unreal Engine** con IA basada en reglas, orientado a estudiantes de primeros semestres de ingeniería.
+
+🛠️ Stack y herramientas:
+- **Lenguajes:** Python, C++, SQL, VHDL
+- **Áreas:** Machine Learning, Computación Gráfica (OpenGL), Arquitectura de Computadores (FPGA/MIPS)
+- **Idiomas:** Español (nativo), Inglés (C1), Chino Mandarín (A2)
+
+📫 Contáctame: jfmunoz203@gmail.com | [LinkedIn](https://www.linkedin.com/in/juan-felipe-mu%C3%B1oz-610034241/)
