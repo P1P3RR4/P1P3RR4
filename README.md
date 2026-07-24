@@ -10,7 +10,7 @@
 
 🛠️ Stack y herramientas:
 - **Lenguajes:** Python, C++, SQL, VHDL
-- **Áreas:** Machine Learning, Computación Gráfica (OpenGL), Arquitectura de Computadores (FPGA/MIPS)
+- **Áreas:** Machine Learning, Computación Gráfica (OpenGL), Arquitectura de Computadores
 - **Idiomas:** Español (nativo), Inglés (C1), Chino Mandarín (A2)
 
 📫 Contáctame: jfmunoz203@gmail.com | [LinkedIn](https://www.linkedin.com/in/juan-felipe-mu%C3%B1oz-610034241/)
